@@ -1,0 +1,21 @@
+[package]
+name = "basic-crate-no-deps-multiple-binaries"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+alice = []
+bob = []
+
+[[bin]]
+name = "basic-crate-no-deps-multiple-binaries-alice"
+path = "src/main.rs"
+required-features = ["alice"]
+
+
+[[bin]]
+name = "basic-crate-no-deps-multiple-binaries-bob"
+path = "src/main.rs"
+required-features = ["bob"]
+
+[dependencies]

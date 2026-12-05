@@ -1,0 +1,17 @@
+[package]
+name = "example-crate"
+version = "0.1.0"
+edition = "2021"
+authors = ["Example Author"]
+description = "An example crate"
+
+[features]
+default = []
+extra = []
+
+[lib]
+name = "examplelib"
+
+[dependencies]
+serde = { version = "1.0.229" }
+serde_json = { version = "1.0.154" }

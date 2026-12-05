@@ -1,0 +1,39 @@
+Te Henare MAHUTA
+Logan WHITE
+Khalil BROWN
+Clyde MADDOX
+Cole HENNESSY
+Kayassou BELL
+Cash WILLIAMS
+Sett SAVAGE
+James HORNEC
+Tyrese WALKER
+Luna ROLLOCKS
+Khyree MONROE
+Tayrese PARKER
+Rodrigo VILA-NUEVA
+Suzy PARKER
+Nate WHITEMORE
+TeMahi MAHUTA
+Te Henare MAHUTA
+Ariki MAHUTA
+Kaito MAHUTA
+Tahu MAHUTA
+Isaac CARTER
+Levi VELASCO
+Rodrigo VILA-NUEVA
+Ortega COSTA
+John BROWN
+Khalil BROWN
+Jayden BROOKS
+Oboy SMORTIZ
+Levi VELASCO
+---
+Savage CLINTON
+Rodrigo VILA-NUEVA
+Mia VALDEZ
+Bartek GRIBAY
+Sika BELL
+Kino MAHUTA
+Mamadou BAMAKO
+Kobe FLENORY

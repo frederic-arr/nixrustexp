@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "pkg_id": "path+file:///home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate#0.1.0",
+      "target": {
+        "kind": [
+          "bin"
+        ],
+        "crate_types": [
+          "bin"
+        ],
+        "name": "alice",
+        "src_path": "/home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate/src/bin/alice.rs",
+        "edition": "2024",
+        "doc": true,
+        "doctest": false,
+        "test": true
+      },
+      "profile": {
+        "name": "release",
+        "opt_level": "3",
+        "lto": "false",
+        "codegen_backend": null,
+        "codegen_units": null,
+        "debuginfo": 0,
+        "split_debuginfo": null,
+        "debug_assertions": false,
+        "overflow_checks": false,
+        "rpath": false,
+        "incremental": false,
+        "panic": "unwind",
+        "strip": {
+          "resolved": {
+            "Named": "debuginfo"
+          }
+        }
+      },
+      "platform": null,
+      "mode": "build",
+      "features": [],
+      "dependencies": []
+    },
+    {
+      "pkg_id": "path+file:///home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate#0.1.0",
+      "target": {
+        "kind": [
+          "bin"
+        ],
+        "crate_types": [
+          "bin"
+        ],
+        "name": "basic-crate",
+        "src_path": "/home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate/src/main.rs",
+        "edition": "2024",
+        "doc": true,
+        "doctest": false,
+        "test": true
+      },
+      "profile": {
+        "name": "release",
+        "opt_level": "3",
+        "lto": "false",
+        "codegen_backend": null,
+        "codegen_units": null,
+        "debuginfo": 0,
+        "split_debuginfo": null,
+        "debug_assertions": false,
+        "overflow_checks": false,
+        "rpath": false,
+        "incremental": false,
+        "panic": "unwind",
+        "strip": {
+          "resolved": {
+            "Named": "debuginfo"
+          }
+        }
+      },
+      "platform": null,
+      "mode": "build",
+      "features": [],
+      "dependencies": []
+    },
+    {
+      "pkg_id": "path+file:///home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate#0.1.0",
+      "target": {
+        "kind": [
+          "bin"
+        ],
+        "crate_types": [
+          "bin"
+        ],
+        "name": "bob",
+        "src_path": "/home/user/dev/github.com/frederic-arr/nix/niru/tests/basic-crate/src/bin/bob.rs",
+        "edition": "2024",
+        "doc": true,
+        "doctest": false,
+        "test": true
+      },
+      "profile": {
+        "name": "release",
+        "opt_level": "3",
+        "lto": "false",
+        "codegen_backend": null,
+        "codegen_units": null,
+        "debuginfo": 0,
+        "split_debuginfo": null,
+        "debug_assertions": false,
+        "overflow_checks": false,
+        "rpath": false,
+        "incremental": false,
+        "panic": "unwind",
+        "strip": {
+          "resolved": {
+            "Named": "debuginfo"
+          }
+        }
+      },
+      "platform": null,
+      "mode": "build",
+      "features": [],
+      "dependencies": []
+    }
+  ],
+  "roots": [
+    0,
+    1,
+    2
+  ]
+}
